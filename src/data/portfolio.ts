@@ -1,5 +1,5 @@
 export const personalInfo = {
-  name: "Ashutosh Singh Chauhan",
+  name: "Ashutosh Singh Chauhann",
   firstName: "Ashutosh",
   lastName: "Chauhan",
   title: "Full Stack Engineer",
