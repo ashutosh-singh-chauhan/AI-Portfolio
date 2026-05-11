@@ -1,16 +1,16 @@
 export const personalInfo = {
-  name: "Ashutosh Chauhan",
+  name: "Ashutosh Singh Chauhan",
   firstName: "Ashutosh",
   lastName: "Chauhan",
   title: "Full Stack Engineer",
-  subtitle: "MERN Specialist & AI Builder",
+  subtitle: "MERN Specialist & Gen AI Specialist",
   tagline: "Building futuristic AI-powered digital experiences.",
   email: "ashutosh.chauhan837@gmail.com",
   phone: "+91 6392414477",
   location: "Bengaluru, Karnataka, India",
-  linkedin: "https://linkedin.com/in/ashutosh-chauhan",
-  github: "https://github.com/ashutosh-chauhan",
-  resume: "/resume.pdf",
+  linkedin: "https://linkedin.com/in/ashutosh-singh-chauhan",
+  github: "https://github.com/ashutosh-singh-chauhan",
+  resume: "/Ashutosh.pdf",
 
   about: `Dynamic MERN Full Stack Engineer with 5+ years of experience driving innovation through JavaScript, ReactJS, and NodeJS. Specialized in building AI-powered applications, scalable SaaS platforms, and high-performance web experiences that push the boundaries of what's possible.`,
 

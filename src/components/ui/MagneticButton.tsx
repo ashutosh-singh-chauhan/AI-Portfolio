@@ -10,6 +10,8 @@ interface MagneticButtonProps {
   onClick?: () => void;
   variant?: "primary" | "secondary" | "ghost";
   href?: string;
+  target?: string;
+  rel?: string;
 }
 
 const primaryStyle = {
@@ -25,6 +27,8 @@ export default function MagneticButton({
   onClick,
   variant = "primary",
   href,
+  target,
+  rel,
 }: MagneticButtonProps) {
   const btnRef = useRef<HTMLButtonElement>(null);
   const aRef = useRef<HTMLAnchorElement>(null);
@@ -69,7 +73,7 @@ export default function MagneticButton({
 
   if (href) {
     return (
-      <motion.a ref={aRef} href={href} {...baseProps}>
+      <motion.a ref={aRef} href={href} target={target} rel={rel} {...baseProps}>
         <span className="relative z-10 flex items-center gap-2">{children}</span>
         {variant === "primary" && (
           <motion.span

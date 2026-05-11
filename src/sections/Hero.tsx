@@ -323,6 +323,8 @@ export default function Hero() {
               variant="secondary"
               className="text-sm px-8 py-3.5"
               href={personalInfo.resume}
+              target="_blank"
+              rel="noopener noreferrer"
             >
               Download CV <Download size={16} />
             </MagneticButton>
