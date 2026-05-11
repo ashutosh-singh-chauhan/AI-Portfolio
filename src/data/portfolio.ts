@@ -1,7 +1,7 @@
 export const personalInfo = {
-  name: "Ashutosh Singh Chauhann",
+  name: "Ashutosh Singh Chauhan",
   firstName: "Ashutosh",
-  lastName: "Chauhan",
+  lastName: "Singh Chauhan",
   title: "Full Stack Engineer",
   subtitle: "MERN Specialist & Gen AI Specialist",
   tagline: "Building futuristic AI-powered digital experiences.",
